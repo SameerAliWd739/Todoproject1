@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Heading -->
+    <h1 class="title">TO-DO LIST</h1>
+
+    <!-- Form -->
+    <form id="todoForm">
+  <input type="text" id="taskInput" placeholder="Enter your task">
+  
+  <input type="date" id="dateInput">
+
+  <!-- Priority -->
+  <select id="priorityInput">
+    <option value="">Select Priority</option>
+    <option value="high">High</option>
+    <option value="medium">Medium</option>
+    <option value="low">Low</option>
+  </select>
+
+  <button type="submit">Add Task</button>
+</form>
+    <!-- Task List -->
+    <div id="taskList"></div>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
